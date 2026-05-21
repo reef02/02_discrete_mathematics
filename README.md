@@ -1,4 +1,4 @@
-# 05_discrete_mathematics
+# discrete_mathematics
 
 Repository pembelajaran dasar Matematika Diskrit untuk computer science dan programming.
 
